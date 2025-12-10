@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+
+# Env secrets
+.env
